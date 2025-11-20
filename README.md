@@ -1,2 +1,2 @@
-# AI-Health-Diagnostics
-Tool that can use video recording of patient describing his illness and want to seek medical support. This AI based analysis may be presented to the doctor for quick results
+# AI Assisted Health Diagnostics
+This app reviews a patient's video in which they describe their symptoms or medical concerns. It then generates a clear and structured summary to support healthcare professionals in understanding the patient's condition more quickly and making informed decisions.
